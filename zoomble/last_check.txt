@@ -1,1 +1,1 @@
-ASC status check 2026-11-29 (after App Review response for 1.0.0)
+ASC status check 2026-11-29 15:45 UTC (daily run, read-only)

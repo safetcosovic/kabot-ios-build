@@ -1,1 +1,1 @@
-ASC status check 2026-11-29 15:45 UTC (daily run, read-only)
+check 2026-12-01 15:00 UTC (scheduled run)

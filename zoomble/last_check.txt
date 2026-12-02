@@ -1,1 +1,1 @@
-check 2026-12-01 15:00 UTC (scheduled run)
+check 2026-12-02 scheduled run (read-only)

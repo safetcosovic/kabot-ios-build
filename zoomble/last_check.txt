@@ -1,1 +1,1 @@
-check 2026-12-02 11:00 UTC (manual run)
+check 2026-12-03 20:20 UTC (scheduled run)

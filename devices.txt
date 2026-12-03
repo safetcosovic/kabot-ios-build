@@ -1,0 +1,106 @@
+
+===== Kabot: Robot Smash Shooter com.kabot.smash
+ version 1.3.1 READY_FOR_DISTRIBUTION created 2026-12-02T01:59
+ version 1.3.0 READY_FOR_DISTRIBUTION created 2026-11-08T12:56
+ submission COMPLETE submitted 2026-12-02T10:16 platform IOS
+   item APPROVED
+ submission COMPLETE submitted 2026-11-23T23:24 platform IOS
+   item APPROVED
+ build 17 VALID 2026-12-02T02:01 
+ build 7 VALID 2026-11-23T14:38 
+ build 4 VALID 2026-11-08T13:56 
+
+===== ZOOMBLE Kart Royale com.zoomble.Zoomble
+ version 1.0.0 WAITING_FOR_REVIEW created 2026-11-12T23:15
+ submission WAITING_FOR_REVIEW submitted 2026-11-29T08:57 platform IOS
+   item READY_FOR_REVIEW
+ build 58902052.0.3 VALID 2026-11-28T03:33 
+ build 202611131145 VALID 2026-11-13T02:48 
+ build 202611131125 VALID 2026-11-13T02:29 
+
+===== Knotsy: Ring Unlock Puzzle com.knotsy.rings
+ version 1.0.1 READY_FOR_DISTRIBUTION created 2026-11-24T01:57
+ version 1.0.0 READY_FOR_DISTRIBUTION created 2026-11-06T02:20
+ submission COMPLETE submitted 2026-12-01T14:56 platform IOS
+   item APPROVED
+ submission COMPLETE submitted 2026-11-14T15:00 platform IOS
+   item APPROVED
+ submission COMPLETE submitted 2026-11-06T20:56 platform IOS
+   item REMOVED
+ build 14 VALID 2026-12-01T01:31 
+ build 9 VALID 2026-11-06T03:42 
+
+===== Unarrow: Tap Away Arrow Puzzle com.unarrow.puzzle
+ version 2.2.0 READY_FOR_DISTRIBUTION created 2026-11-24T01:54
+ version 2.1.2 READY_FOR_DISTRIBUTION created 2026-11-06T02:22
+ submission COMPLETE submitted 2026-12-01T14:52 platform IOS
+   item APPROVED
+ submission COMPLETE submitted 2026-11-14T15:02 platform IOS
+   item APPROVED
+ submission COMPLETE submitted 2026-11-06T20:48 platform IOS
+   item REMOVED
+ build 11 VALID 2026-12-01T01:10 
+ build 10 VALID 2026-11-06T03:39 
+
+===== Truckzy: Truck Parking Jam com.truckzy.cargo
+ version 1.0.1 READY_FOR_DISTRIBUTION created 2026-11-24T01:58
+ version 1.0.0 READY_FOR_DISTRIBUTION created 2026-11-06T02:18
+ submission COMPLETE submitted 2026-12-01T14:59 platform IOS
+   item APPROVED
+ submission COMPLETE submitted 2026-11-14T15:04 platform IOS
+   item APPROVED
+ submission COMPLETE submitted 2026-11-06T20:40 platform IOS
+   item REMOVED
+ build 15 VALID 2026-12-01T01:36 
+ build 8 VALID 2026-11-06T03:36 
+DONE
+
+===== ZOOMBLE readiness (read-only)
+ contentRights DOES_NOT_USE_THIRD_PARTY_CONTENT | primaryLocale en-US
+ appInfo WAITING_FOR_REVIEW | ageRating NINE_PLUS
+  primaryCategory GAMES
+  info loc en-US name 19 subtitle 26 privacyUrl True
+  info loc tr name 19 subtitle 29 privacyUrl True
+  info loc id name 19 subtitle 25 privacyUrl True
+  info loc pt-BR name 19 subtitle 28 privacyUrl True
+  info loc es-MX name 19 subtitle 30 privacyUrl True
+  age rating set: {'advertising': True, 'violenceCartoonOrFantasy': 'INFREQUENT_OR_MILD'}
+  age rating UNSET fields: []
+ no editable version
+ availability 200
+ price schedule 200
+
+ MISSING: ['editable version']
+ NOTE: App Privacy labels (data collection) are not readable via API - check in App Store Connect web.
+DONE
+
+===== ZOOMBLE TestFlight crashes (read-only)
+ count 1
+ crash 2026-11-13T07:54 iPhone19_2 27.2 build com.zoomble.Zoomble comment: Igrica se nije ni pokrenula 
+  Version:             1.0.0 (202611130838)
+  OS Version:          iPhone OS 27.2 (24B119)
+  Exception Type:  EXC_BAD_ACCESS (SIGKILL)
+  Exception Subtype: KERN_PROTECTION_FAILURE at 0x0000000000000000
+  Exception Codes: 0x0000000000000002, 0x0000000000000000
+  Termination Reason: CODESIGNING 2 Invalid Page
+  Triggered by Thread:  1
+  Thread 1 Crashed:
+  0   ???                           	0x0000000000000000 0x0 + 0
+  1   Zoomble-IOS-Shipping          	0x000000010aca5044 sqlite3Malloc + 116
+  2   Zoomble-IOS-Shipping          	0x000000010acb9274 openDatabase + 156
+  3   Zoomble-IOS-Shipping          	0x0000000104779d08 GADForwardedUserDefaults + 1468
+  4   Zoomble-IOS-Shipping          	0x0000000104779a58 GADForwardedUserDefaults + 780
+  5   Zoomble-IOS-Shipping          	0x0000000104779938 GADForwardedUserDefaults + 492
+  6   libdispatch.dylib             	0x00000001c396ffb0 0x1c3955000 + 110512
+  7   libdispatch.dylib             	0x00000001c395989c swift::TaskLocal::Storage::pushValue(swift::AsyncTask*, swift::HeapObject const*, swift::OpaqueValue*, swift::TargetMetadata<swift::InProcess> const*) + 184
+  8   Zoomble-IOS-Shipping          	0x0000000104779918 GADForwardedUserDefaults + 460
+  9   Zoomble-IOS-Shipping          	0x00000001047033bc GADApplicationVerifyPublisherInitializedCorrectly + 3548
+  10  libdispatch.dylib             	0x00000001c3956c74 0x1c3955000 + 7284
+  11  libdispatch.dylib             	0x00000001c396ffb0 0x1c3955000 + 110512
+  12  libdispatch.dylib             	0x00000001c395b0e0 AppDistributorType.init(rawValue:) + 92
+  13  libdispatch.dylib             	0x00000001c3968d0c 0x1c3955000 + 81164
+  14  libdispatch.dylib             	0x00000001c39693f0 0x1c3955000 + 82928
+  15  libsystem_pthread.dylib       	0x0000000195911178 0x195910000 + 4472
+  16  libsystem_pthread.dylib       	0x0000000195910910 0x195910000 + 2320
+ screenshotFeedback 200 1
+DONE
